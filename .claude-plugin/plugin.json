@@ -7,7 +7,7 @@
   "homepage": "https://recruitly.dev/integrations/mcp/",
   "license": "MIT",
   "keywords": ["recruitment", "crm", "ats", "staffing", "timesheets"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://recruitly.dev/integrations/mcp/",
   "supportUrl": "https://help.recruitly.app",
   "privacyPolicyUrl": "https://recruitly.io/privacy-policy",
