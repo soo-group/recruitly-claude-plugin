@@ -1,14 +1,24 @@
 {
   "name": "recruitly",
   "displayName": "Recruitly",
-  "version": "1.0.0",
-  "description": "Work your Recruitly CRM from Claude: candidates, jobs, pipelines, clients, timesheets, campaigns and reports, with step-by-step skills for the recruitment jobs that take several steps.",
-  "author": { "name": "Recruitly", "email": "support@recruitly.io", "url": "https://recruitly.io" },
-  "homepage": "https://recruitly.dev/integrations/mcp/",
+  "version": "1.0.1",
+  "description": "Connect Recruitly to Claude with one address. Search, add candidates and clients, update records, move pipelines, log notes and design campaign emails by asking. Free on every plan.",
+  "author": {
+    "name": "Recruitly",
+    "email": "support@recruitly.io",
+    "url": "https://recruitly.io"
+  },
+  "homepage": "https://recruitly.io/mcp-for-claude",
   "license": "MIT",
-  "keywords": ["recruitment", "crm", "ats", "staffing", "timesheets"],
+  "keywords": [
+    "recruitment",
+    "crm",
+    "ats",
+    "staffing",
+    "timesheets"
+  ],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://recruitly.dev/integrations/mcp/",
+  "documentationUrl": "https://recruitly.io/mcp-for-claude",
   "supportUrl": "https://help.recruitly.app",
   "privacyPolicyUrl": "https://recruitly.io/privacy-policy",
   "termsOfServiceUrl": "https://recruitly.io/terms-of-service"

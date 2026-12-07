@@ -1,7 +1,10 @@
 # Recruitly for Claude
 
-Recruitly is a CRM and applicant tracking system for recruitment agencies. This plugin connects Claude to your Recruitly
-account and gives it skills for the recruitment jobs that take several steps.
+Recruitly is the operating system for recruitment agencies: CRM, ATS, sourcing and marketing, with an AI phone system
+and an AI meeting assistant built in. One platform, one database, one bill.
+
+Connect Recruitly to Claude with one address. Search, add candidates and clients, update records, move pipelines, log
+notes and design campaign emails by asking. Free on every plan.
 
 ## What is in the plugin
 
@@ -54,7 +57,8 @@ Privacy policy: https://recruitly.io/privacy-policy
 
 ## Help
 
-- Connector guide and the full tool list: https://recruitly.dev/integrations/mcp/
+- Recruitly for Claude: https://recruitly.io/mcp-for-claude
+- The full tool list: https://recruitly.dev/integrations/mcp/
 - Help centre: https://help.recruitly.app
 - Email: support@recruitly.io
 
