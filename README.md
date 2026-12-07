@@ -53,6 +53,12 @@ AI Assistant Access switches allow.
 - Recruitly records each tool call by name and whether it worked, not its content, so an agency can see how its
   connector is used.
 
+## AI models
+
+Some Recruitly tools pass your request to another AI model, and that model writes the answer: AI Match, AI fields,
+scorecard answers, website looks and Simi's summaries. Recruitly runs those models through Cloudflare AI Gateway, on
+Google Gemini 3.5 Flash and similar models. Claude does not write those answers.
+
 Privacy policy: https://recruitly.io/privacy-policy
 
 ## Help

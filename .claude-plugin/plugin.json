@@ -1,7 +1,7 @@
 {
   "name": "recruitly",
   "displayName": "Recruitly",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Connect Recruitly to Claude with one address. Search, add candidates and clients, update records, move pipelines, log notes and design campaign emails by asking. Free on every plan.",
   "author": {
     "name": "Recruitly",
